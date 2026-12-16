@@ -5,7 +5,7 @@ Caada ejercicio otorga un punto del supuesto práctico. Generalmente, solo neces
 
 1. Establece el color del fondo de todo el _body_ con el valor de la variable _--bg-purple_ 
 2. Establece un valor _alt_ adecuado para mejorar la accesibilidad a la imagen `<img src="./images/hero-product-ui.png" alt="" />`
-3. El *logo* de la Web crece demasiado. Establece la propiedad CSS  adecuadamente para crezca , como mucho, *250px* de ancho.
+3. El *logo* de la Web crece demasiado. Establece una propiedad CSS adecuadamente para crezca , como mucho, *250px* de ancho.
 4. El texto _El mejor trabajo en equipo comienza con un centro digital_ es demasiado pequeño, sobretodo en pantallas grandes. Utiliza una unidad _CSS relativa_ con un valor aproximado para que el tamaño de la fuente sea mayor y se lea mejor.
 5. El texto _PRUEBALO GRATIS_ del botón no tiene suficiente contraste. Usa un color adecuado para el fondo blanco.
 6. El grosor del texto de los botones no es adecuado. Aumenta el `font-weight` a `700` para *todos* los `<button>`.
