@@ -16,3 +16,8 @@ Caada ejercicio otorga un punto del supuesto práctico. Generalmente, solo neces
 
 9. En pantallas con un viewport *superior a 768px* queremos que los elementos del _header_ se coloquen uno al lado del otro para aprovechar el espacio disponible. Es decir, a la izquierda debe quedar el texto, y a la derecha, la captura de pantalla de la aplicación _Slack_
 
+
+## Recursos para el alumnado
+
+- [Rúbrica de evaluación](./RUBRICA.md)
+- [Prompt para consultar a la IA](./PROMPT-PARA-IA.md)
